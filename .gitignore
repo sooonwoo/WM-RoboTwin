@@ -1,0 +1,10 @@
+outputs
+__pycache__
+ckpts
+.ruff_cache
+AGENTS.md
+CLAUDE.md
+hf
+codes_reference
+logs
+RoboTwin
